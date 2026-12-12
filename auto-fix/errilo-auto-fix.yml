@@ -56,7 +56,7 @@ jobs:
       # Your project's setup, so that the agent can run the tests.
       - uses: actions/setup-node@v6
         with:
-          node-version: 24
+          node-version: 26 # your project's version, or node-version-file: .nvmrc
       - run: npm ci
 
       - id: errilo
